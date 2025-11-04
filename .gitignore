@@ -1,0 +1,33 @@
+.vscode
+.idea
+
+build/
+x402-demo
+
+.env
+
+# Ignore local config but keep example config
+*.local.yaml
+*.yaml
+
+
+# Logs
+*.log
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
